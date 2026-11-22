@@ -112,6 +112,8 @@ Select an option (1-5): 3
 Enter the task number to mark as completed: 1
 Task 1 marked as completed!
 ```
+## Author
+Branham Simiyu.
 
 
 
