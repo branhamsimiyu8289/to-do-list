@@ -4,8 +4,6 @@ A simple, interactive command-line to-do list application written in Python desi
 
 ---
 
-## 🚀 What It Is, Why I Made It, and What It Does
-
 ### What It Is
 This is a lightweight, command-line interface (CLI) task management tool built entirely in Python. It runs locally in your terminal, offering a straightforward menu-driven experience without requiring any complex database setups or external dependencies.
 
