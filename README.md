@@ -1,4 +1,4 @@
-# To-Do List Application
+# A To-Do List Application
 
 A simple, interactive command-line to-do list application written in Python designed to help users efficiently manage daily tasks directly from the terminal.
 
